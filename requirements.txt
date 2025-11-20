@@ -1,0 +1,10 @@
+six
+tqdm
+numpy
+scipy
+pandas
+matplotlib
+tensorflow
+keras
+torch
+torchvision
